@@ -1,3 +1,5 @@
+![](https://x02.me/i/BE8ZX.png)
+
 # **Hermes Retro-Bridge (Classic Mac OS Edition)**
 
 A lightweight, zero-dependency Python asynchronous bridge that allows vintage Macintosh computers (running System 7, 8, or 9\) to communicate natively with modern **Hermes Agent Gateways** and OpenAI-compatible AI endpoints.
